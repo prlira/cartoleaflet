@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Flood Risk & Ghost Projects</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+
+<div id="map"></div>
+
+<div id="storybox">
+  <strong>In 2024</strong>, President Ferdinand Marcos Jr. ordered a probe into 
+  <em>ghost projects</em>: publicly funded infrastructure that exists on paper but not on the ground.
+  <br><br>
+  This map reveals where flood control funds vanish, exposing the hidden cost of corruption
+  on sustainable cities and communities.
+</div>
+
+<div id="controls">
+  <button id="toggleSliderBtn">Cost Allocation Per Province</button>
+  <div id="priceContainer" style="display:none; margin-top:5px;">
+    <input type="range" id="priceSlider" min="0" max="50000000000" step="1000000">
+    <span id="priceValue">0</span> <span style="font-size: 0.8em; color: #555;">PHP (70M PHP = 1M EUR)</span>
+  </div>
+</div>
+
+
+<div id="mapHeader">
+  FLOODED WITH GHOSTS:<br>
+  Ghost Flood Control Project <br>of Megamanila, Philippines
+</div>
+
+<div id="provincePanel">
+  <h3 id="provinceName">Hover over a province</h3>
+  <img id="provinceImage" src="" alt="" />
+  <p id="provinceText"></p>
+</div>
+
+<div id="flood-strip"></div>
+<div id="bottomLogos">
+  <img src="css/images/logo (2).png" alt="Logo 1">
+  <img src="css/images/logo (3).png" alt="Logo 2">
+  <img src="css/images/logo (1).png" alt="Logo 3">
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="data/provinces.js"></script>
+<script src="data/regions.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
